@@ -13,6 +13,40 @@ export type GalleryItem = {
 export const galleryItems: GalleryItem[] = [
   // --------------- Latest ---------------
   {
+    id: "photo-50",
+    kind: "image",
+    category: "Scholarships",
+    src: "/gallery/photo-50.jpg",
+    alt: "Erasmus Mundus EMLE Scholarship 2027/28 for Pakistani students, a fully funded one year English taught Master's in Law and Economics with study in up to three countries",
+    caption: "Erasmus Mundus EMLE Scholarship 2027/28",
+  },
+  {
+    id: "photo-51",
+    kind: "image",
+    category: "Guidance & Advice",
+    src: "/gallery/photo-51.jpg",
+    alt: "Overseas Employment Corporation public notice in Urdu on the Employment Permit System for South Korea, explaining that recruitment runs government to government and warning that no agent can guarantee selection or a work permit",
+    caption: "EPS South Korea: official OEC advisory",
+  },
+  {
+    id: "photo-49",
+    kind: "image",
+    category: "Our Services",
+    src: "/gallery/photo-49.jpg",
+    alt: "CACC one month crash English language course covering reading, writing, listening and speaking, tailored to your field and trade, offered online across Pakistan and in person in Karachi",
+    caption: "One-month crash English course",
+  },
+  {
+    id: "photo-52",
+    kind: "image",
+    category: "Our Services",
+    src: "/gallery/photo-52.jpg",
+    alt: "CACC three day secretarial and soft skills learning session in Karachi, covering note sheets, official letters, high level briefings and office orders and notifications",
+    caption: "Three-day secretarial and soft skills session",
+  },
+
+  // --------------- Latest ---------------
+  {
     id: "photo-42",
     kind: "image",
     category: "Scholarships",
